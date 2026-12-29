@@ -1,5 +1,7 @@
 <p align="center"><img src="docs/images/logo.png" width="200" alt="EMS Command Pro"></p>
 
+<p align="center"><img src="docs/images/infographic-nl.webp" width="95%" alt="EMS Command Pro: het overzicht en startpunt voor al je energie-apps in Home Assistant"></p>
+
 <p align="center"><a href="https://github.com/satscan1/ems-command-pro/releases"><img src="https://img.shields.io/github/v/release/satscan1/ems-command-pro" alt="Release"></a> <a href="https://github.com/satscan1/ems-command-pro"><img src="https://img.shields.io/github/stars/satscan1/ems-command-pro?style=flat&logo=github" alt="Stars"></a> <a href="https://ko-fi.com/satscan"><img src="https://img.shields.io/badge/Ko--fi-satscan-FF5E5B?logo=kofi&logoColor=white" alt="Support me on Ko-fi"></a></p>
 
 # EMS Command Pro
