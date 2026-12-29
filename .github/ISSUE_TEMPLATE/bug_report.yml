@@ -1,0 +1,39 @@
+---
+name: Something does not work
+description: Report a problem with EMS Command Pro
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting. **Do not paste private data** (addresses, names, passwords, tokens).
+  - type: input
+    id: version
+    attributes:
+      label: EMS Command Pro version
+    validations:
+      required: true
+  - type: input
+    id: ha_version
+    attributes:
+      label: Home Assistant version
+    validations:
+      required: true
+  - type: textarea
+    id: apps
+    attributes:
+      label: Which SatScan apps do you use, and which versions?
+      description: For example Batterijplan Pro 1.2.2 and EV-Control Pro 5.2.2.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: status
+    attributes:
+      label: What the screen shows
+      description: The text of a notification, or a screenshot. Also say whether you use a tablet, computer or phone.
