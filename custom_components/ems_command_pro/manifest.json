@@ -1,0 +1,20 @@
+{
+  "domain": "ems_command_pro",
+  "name": "EMS Command Pro",
+  "codeowners": [
+    "@satscan1"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "frontend",
+    "http",
+    "lovelace"
+  ],
+  "documentation": "https://github.com/satscan1/ems-command-pro",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/satscan1/ems-command-pro/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "1.0.0"
+}

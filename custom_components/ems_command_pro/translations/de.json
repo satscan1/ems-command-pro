@@ -1,0 +1,14 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "EMS Command Pro",
+        "description": "Fügt das Dashboard EMS Command Pro zur Seitenleiste hinzu. Es zeigt nur Daten an und schaltet nichts."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "EMS Command Pro ist bereits installiert.",
+      "already_configured": "EMS Command Pro ist bereits installiert."
+    }
+  }
+}
