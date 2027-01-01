@@ -1,7 +1,5 @@
 <p align="center"><img src="docs/images/logo.png" width="200" alt="EMS Command Pro"></p>
 
-<p align="center"><img src="docs/images/infographic-nl.webp" width="95%" alt="EMS Command Pro: het overzicht en startpunt voor al je energie-apps in Home Assistant"></p>
-
 <p align="center"><a href="https://github.com/satscan1/ems-command-pro/releases"><img src="https://img.shields.io/github/v/release/satscan1/ems-command-pro" alt="Release"></a> <a href="https://github.com/satscan1/ems-command-pro"><img src="https://img.shields.io/github/stars/satscan1/ems-command-pro?style=flat&logo=github" alt="Stars"></a> <a href="https://ko-fi.com/satscan"><img src="https://img.shields.io/badge/Ko--fi-satscan-FF5E5B?logo=kofi&logoColor=white" alt="Support me on Ko-fi"></a></p>
 
 # EMS Command Pro
@@ -10,7 +8,23 @@
 
 *English: [README.md](README.md) · Deutsch: [README.de.md](README.de.md)*
 
+*Versie 1.0.0*
+
 EMS Command Pro zet je energie op één scherm in Home Assistant: wat er nu gebeurt, wat er gepland staat en wat het je opleverde. Het brengt samen wat Batterijplan Pro, EV-Control Pro en Battery Capacity Pro weten. Op je tablet, computer of telefoon.
+
+✨ **[Wat maakt EMS Command Pro zo bijzonder?](docs/why-ems-command-pro.nl.md)** Lees de zes kenmerken →
+
+<p align="center"><img src="docs/images/infographic-nl.webp" width="95%" alt="EMS Command Pro: het overzicht en startpunt voor al je energie-apps in Home Assistant"></p>
+
+## Wat EMS Command Pro doet
+
+- **Alles op één scherm.** Prijs, zon, thuisbatterij en auto in één grafiek.
+- **Nu en straks.** Wat er nu loopt en wat je apps gaan doen, met tijden en kWh.
+- **Laat zien wat het oplevert.** Vandaag, gisteren, 7 en 30 dagen.
+- **Zegt het als er iets is.** De meldingen van je apps op één plek, met wat je kunt doen.
+- **Meters en rapport.** Waar je stroom nu naartoe gaat, en één rapport over al je apps.
+- **Kijkt alleen.** Het schakelt niets; je apps sturen en werken ook zonder dit scherm.
+- **Voor elk scherm.** Tablet, computer en telefoon, licht en donker, in het Nederlands, Engels en Duits.
 
 ## Wat je ziet
 
@@ -35,6 +49,18 @@ De bedragen op de plaat zijn voorbeeldcijfers.
 
 EMS Command Pro kijkt alleen: het schakelt niets. Het sturen doen je apps.
 
+De uitleg per scherm staat in [02 · Het scherm](docs/02-screen.nl.md).
+
+**Andere schermen**
+
+Meters, Opbrengst en kosten, Capaciteit, Advies, Rapport en Controle, met voorbeeldcijfers.
+
+<p align="center"><img src="docs/screenshots/nl/02-meters.webp" width="48%" alt="Meters"> <img src="docs/screenshots/nl/03-earnings.webp" width="48%" alt="Opbrengst en kosten"> <img src="docs/screenshots/nl/04-capacity.webp" width="48%" alt="Capaciteit"> <img src="docs/screenshots/nl/05-advice.webp" width="48%" alt="Advies"> <img src="docs/screenshots/nl/06-report.webp" width="48%" alt="Rapport"> <img src="docs/screenshots/nl/07-check.webp" width="48%" alt="Controle"></p>
+
+## Nieuw in 1.0.0
+
+De eerste uitgave. Alle wijzigingen staan in de [CHANGELOG](CHANGELOG.md) en de [release notes van 1.0.0](docs/release-notes-1.0.0.md) (Engels).
+
 ## Wat je nodig hebt
 
 EMS Command Pro krijgt zijn gegevens van de andere SatScan-apps. Je hebt er minstens één nodig; met alle drie is het scherm compleet.
@@ -57,6 +83,20 @@ Mist er een app? Dan blijft dat deel leeg. Is een app te oud? Dan zegt het scher
 5. Open **EMS Command Pro** in de zijbalk en zet ook daar **Aansluiten op EMS** aan.
 
 Net geïnstalleerd of bijgewerkt? De geschiedenis vult zich vanzelf; na 24 uur is de grafiek compleet.
+
+Meer uitleg: [01 · Installatie](docs/01-installation.nl.md).
+
+## Documentatie
+
+| | |
+|---|---|
+| [Wat maakt EMS Command Pro zo bijzonder?](docs/why-ems-command-pro.nl.md) | De zes kenmerken |
+| [01 · Installatie](docs/01-installation.nl.md) | Wat je nodig hebt, installeren, een tablet aan de muur |
+| [02 · Het scherm](docs/02-screen.nl.md) | Wat elk scherm laat zien en wat je doet |
+| [03 · Hoe het werkt](docs/03-how-it-works.nl.md) | Waar de gegevens vandaan komen en hoe vers ze zijn |
+| [04 · Onderhoud en bijwerken](docs/04-maintenance.nl.md) | Bijwerken, een app erbij of eraf, verwijderen |
+| [05 · Problemen oplossen](docs/05-troubleshooting.nl.md) | Als er iets leeg blijft of niet klopt |
+| [06 · Veelgestelde vragen](docs/06-faq.nl.md) | Zes korte antwoorden |
 
 ## Vragen en problemen
 

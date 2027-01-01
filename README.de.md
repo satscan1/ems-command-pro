@@ -1,7 +1,5 @@
 <p align="center"><img src="docs/images/logo.png" width="200" alt="EMS Command Pro"></p>
 
-<p align="center"><img src="docs/images/infographic-de.webp" width="95%" alt="EMS Command Pro: die Übersicht und der Startpunkt für alle deine Energie-Apps in Home Assistant"></p>
-
 <p align="center"><a href="https://github.com/satscan1/ems-command-pro/releases"><img src="https://img.shields.io/github/v/release/satscan1/ems-command-pro" alt="Release"></a> <a href="https://github.com/satscan1/ems-command-pro"><img src="https://img.shields.io/github/stars/satscan1/ems-command-pro?style=flat&logo=github" alt="Stars"></a> <a href="https://ko-fi.com/satscan"><img src="https://img.shields.io/badge/Ko--fi-satscan-FF5E5B?logo=kofi&logoColor=white" alt="Support me on Ko-fi"></a></p>
 
 # EMS Command Pro
@@ -10,7 +8,23 @@
 
 *English: [README.md](README.md) · Nederlands: [README.nl.md](README.nl.md)*
 
+*Version 1.0.0*
+
 EMS Command Pro zeigt deine Energie auf einem Bildschirm in Home Assistant: was jetzt passiert, was geplant ist und was es dir gebracht hat. Es führt zusammen, was Batterijplan Pro, EV-Control Pro und Battery Capacity Pro wissen. Auf Tablet, Computer oder Handy.
+
+✨ **[Was macht EMS Command Pro so besonders?](docs/why-ems-command-pro.de.md)** Lies die sechs Merkmale →
+
+<p align="center"><img src="docs/images/infographic-de.webp" width="95%" alt="EMS Command Pro: die Übersicht und der Startpunkt für alle deine Energie-Apps in Home Assistant"></p>
+
+## Was EMS Command Pro tut
+
+- **Alles auf einem Bildschirm.** Preis, Sonne, Hausbatterie und Auto in einem Diagramm.
+- **Jetzt und gleich.** Was gerade läuft und was deine Apps tun werden, mit Zeiten und kWh.
+- **Zeigt, was es bringt.** Heute, gestern, 7 und 30 Tage.
+- **Sagt Bescheid, wenn etwas ist.** Die Meldungen deiner Apps an einer Stelle, mit dem, was du tun kannst.
+- **Messwerte und Bericht.** Wohin dein Strom gerade geht, und ein Bericht über alle deine Apps.
+- **Schaut nur zu.** Es schaltet nichts; deine Apps steuern und funktionieren auch ohne diesen Bildschirm.
+- **Für jeden Bildschirm.** Tablet, Computer und Handy, hell und dunkel, auf Deutsch, Englisch und Niederländisch.
 
 ## Was du siehst
 
@@ -35,6 +49,18 @@ Die Beträge im Bild sind Beispielwerte.
 
 EMS Command Pro schaut nur zu: Es schaltet nichts. Das Steuern übernehmen deine Apps.
 
+Die Erklärung zu jedem Bildschirm steht in [02 · Der Bildschirm](docs/02-screen.de.md).
+
+**Weitere Bildschirme**
+
+Messwerte, Ertrag und Kosten, Kapazität, Empfehlung, Bericht und Prüfung, mit Beispielwerten.
+
+<p align="center"><img src="docs/screenshots/de/02-meters.webp" width="48%" alt="Messwerte"> <img src="docs/screenshots/de/03-earnings.webp" width="48%" alt="Ertrag und Kosten"> <img src="docs/screenshots/de/04-capacity.webp" width="48%" alt="Kapazität"> <img src="docs/screenshots/de/05-advice.webp" width="48%" alt="Empfehlung"> <img src="docs/screenshots/de/06-report.webp" width="48%" alt="Bericht"> <img src="docs/screenshots/de/07-check.webp" width="48%" alt="Prüfung"></p>
+
+## Neu in 1.0.0
+
+Die erste Ausgabe. Alle Änderungen stehen im [CHANGELOG](CHANGELOG.md) und in den [Release Notes von 1.0.0](docs/release-notes-1.0.0.md) (Englisch).
+
 ## Was du brauchst
 
 EMS Command Pro bekommt seine Daten von den anderen SatScan-Apps. Du brauchst mindestens eine davon; mit allen dreien ist der Bildschirm vollständig.
@@ -57,6 +83,20 @@ Fehlt eine App? Dann bleibt ihr Teil leer. Ist eine App zu alt? Dann sagt dir de
 5. Öffne **EMS Command Pro** in der Seitenleiste und schalte auch dort **Mit EMS verbinden** ein.
 
 Gerade installiert oder aktualisiert? Der Verlauf füllt sich von selbst; nach 24 Stunden ist das Diagramm vollständig.
+
+Mehr Details: [01 · Installation](docs/01-installation.de.md).
+
+## Dokumentation
+
+| | |
+|---|---|
+| [Was macht EMS Command Pro so besonders?](docs/why-ems-command-pro.de.md) | Die sechs Merkmale |
+| [01 · Installation](docs/01-installation.de.md) | Was du brauchst, Installation, ein Tablet an der Wand |
+| [02 · Der Bildschirm](docs/02-screen.de.md) | Was jeder Bildschirm zeigt und was du tust |
+| [03 · So funktioniert es](docs/03-how-it-works.de.md) | Woher die Daten kommen und wie frisch sie sind |
+| [04 · Wartung und Aktualisieren](docs/04-maintenance.de.md) | Aktualisieren, eine App hinzufügen oder entfernen |
+| [05 · Probleme lösen](docs/05-troubleshooting.de.md) | Wenn etwas leer bleibt oder nicht stimmt |
+| [06 · Häufige Fragen](docs/06-faq.de.md) | Sechs kurze Antworten |
 
 ## Fragen und Probleme
 

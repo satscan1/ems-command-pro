@@ -7,9 +7,9 @@ rel="$1"
 tag=$(jq -r .tag_name "$rel"); name=$(jq -r '.name // ""' "$rel")
 url=$(jq -r .html_url "$rel"); when=$(jq -r '.published_at // empty' "$rel")
 body=$(jq -r '.body // ""' "$rel" | tr -d '\r')
-# Logo: the SatScan logo from the house style, served from the Batterijplan Pro repository.
+# Logo: the SatScan logo from the house style, served from this repository.
 # Breathing version top right in the message, still version as the avatar of the post.
-raw="https://raw.githubusercontent.com/satscan1/batterijplan-pro/main/.github/discord"
+raw="https://raw.githubusercontent.com/satscan1/ems-command-pro/main/.github/discord"
 logo="${raw}/satscan-logo-neon-ademend.webp"
 avatar="${raw}/satscan-logo-neon.png"
 
