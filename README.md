@@ -12,18 +12,26 @@
 
 EMS Command Pro puts your energy on one screen in Home Assistant: what happens now, what is planned and what it brought you. It brings together what Batterijplan Pro, EV-Control Pro and Battery Capacity Pro know. On your tablet, computer or phone.
 
-<p align="center"><img src="docs/images/overview-en.png" width="95%" alt="EMS Command Pro: the main screen"></p>
+## What you see
+
+<p align="center"><img src="docs/images/overview-numbered-en.webp" width="95%" alt="EMS Command Pro: the main screen with numbers"></p>
 
 The amounts in the picture are sample figures.
 
-## What you see
-
-- **Chart**: the electricity price, the solar forecast and the charge of your home battery and car, looking back and ahead. The bars show when something charges or discharges.
-- **Current action**: what runs now or comes next.
-- **Schedule**: what your apps are going to do, with times and kWh.
-- **Past period**: savings, charging price, use and solar for today, yesterday, 7 and 30 days.
-- **Meters**: where your power comes from and where it goes, at this moment.
-- **All in order?** Notifications of your apps in one place, with the cause and what you can do.
+1. **Connect to EMS**: the coupling with your other SatScan apps, on or off. Tap the dot for an explanation.
+2. **All in order**: if something needs your attention, it shows here. Tap it for the cause and what you can do.
+3. **Buttons**: Meters (where your power comes from and where it goes right now), Earnings and cost, Capacity, Advice, Report and Check. Discord is on the right.
+4. **Your cars**: how full they are and whether they are charging. A tap opens EV-Control Pro.
+5. **Your other apps**: whether they are up to date. A tap opens the app.
+6. **Price this quarter**: what electricity costs now per kWh.
+7. **Benefit of your battery** compared with Zero on the Meter: yesterday, now and expected.
+8. **Home battery now**: how full your battery is, in percent and kWh.
+9. **Chart**: the price, the solar and the charge of your home battery and car. Left of Now is what has been, right is what is expected. Tap for the details.
+10. **Bars per quarter**: what your battery (Pro) and your cars do. The colours are listed below the chart.
+11. **Bars in the chart**: switches the coloured bars in the chart on or off.
+12. **Current action**: what runs now or comes next.
+13. **Schedule**: what your apps are going to do, with times and kWh. Tap a line to see that moment in the chart.
+14. **Past period**: savings, charging price, use and solar for today, yesterday, 7 and 30 days. Tap the title for more.
 
 EMS Command Pro only looks: it does not switch anything. Your apps do the steering.
 

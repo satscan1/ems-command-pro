@@ -12,18 +12,26 @@
 
 EMS Command Pro zet je energie op één scherm in Home Assistant: wat er nu gebeurt, wat er gepland staat en wat het je opleverde. Het brengt samen wat Batterijplan Pro, EV-Control Pro en Battery Capacity Pro weten. Op je tablet, computer of telefoon.
 
-<p align="center"><img src="docs/images/overview-nl.png" width="95%" alt="EMS Command Pro: het hoofdscherm"></p>
+## Wat je ziet
+
+<p align="center"><img src="docs/images/overview-numbered-nl.webp" width="95%" alt="EMS Command Pro: het hoofdscherm met nummers"></p>
 
 De bedragen op de plaat zijn voorbeeldcijfers.
 
-## Wat je ziet
-
-- **Grafiek**: de stroomprijs, de zonverwachting en de lading van je thuisbatterij en auto, terug en vooruit in de tijd. De balken tonen wanneer er iets laadt of ontlaadt.
-- **Actuele actie**: wat er nu loopt of als eerste komt.
-- **Planning**: wat je apps gaan doen, met tijden en kWh.
-- **Afgelopen periode**: voordeel, laadprijs, verbruik en zon van vandaag, gisteren, 7 en 30 dagen.
-- **Meters**: waar je stroom op dit moment vandaan komt en naartoe gaat.
-- **Alles in orde?** De meldingen van je apps bij elkaar, met de oorzaak en wat je kunt doen.
+1. **Aansluiten op EMS**: de koppeling met je andere SatScan-apps, aan of uit. Tik op de stip voor uitleg.
+2. **Alles in orde**: vraagt iets je aandacht, dan staat het hier. Tik erop voor de oorzaak en wat je kunt doen.
+3. **Knoppen**: Meters (waar je stroom nu vandaan komt en naartoe gaat), Opbrengst en kosten, Capaciteit, Advies, Rapport en Controle. Rechts staat Discord.
+4. **Je auto's**: hoe vol ze zijn en of ze laden. Een tik opent EV-Control Pro.
+5. **Je andere apps**: of ze actueel zijn. Een tik opent de app.
+6. **Prijs dit kwartier**: wat stroom nu kost per kWh.
+7. **Voordeel van je batterij** ten opzichte van Nul op de Meter: gisteren, nu en verwacht.
+8. **Thuisbatterij nu**: hoe vol je batterij is, in procenten en kWh.
+9. **Grafiek**: de prijs, de zon en de lading van je thuisbatterij en auto. Links van Nu wat geweest is, rechts wat er verwacht wordt. Tik voor de details.
+10. **Balken per kwartier**: wat je batterij (Pro) en je auto's doen. De kleuren staan onder de grafiek.
+11. **Staven in de grafiek**: zet de gekleurde staven aan of uit.
+12. **Actuele actie**: wat er nu loopt of als eerste komt.
+13. **Planning**: wat je apps gaan doen, met tijden en kWh. Tik op een regel om dat moment in de grafiek te zien.
+14. **Afgelopen periode**: voordeel, laadprijs, verbruik en zon van vandaag, gisteren, 7 en 30 dagen. Tik op de titel voor meer.
 
 EMS Command Pro kijkt alleen: het schakelt niets. Het sturen doen je apps.
 

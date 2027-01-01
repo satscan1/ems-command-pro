@@ -12,18 +12,26 @@
 
 EMS Command Pro zeigt deine Energie auf einem Bildschirm in Home Assistant: was jetzt passiert, was geplant ist und was es dir gebracht hat. Es führt zusammen, was Batterijplan Pro, EV-Control Pro und Battery Capacity Pro wissen. Auf Tablet, Computer oder Handy.
 
-<p align="center"><img src="docs/images/overview-de.png" width="95%" alt="EMS Command Pro: der Hauptbildschirm"></p>
+## Was du siehst
+
+<p align="center"><img src="docs/images/overview-numbered-de.webp" width="95%" alt="EMS Command Pro: der Hauptbildschirm mit Nummern"></p>
 
 Die Beträge im Bild sind Beispielwerte.
 
-## Was du siehst
-
-- **Diagramm**: Strompreis, Solarprognose und Ladung von Hausbatterie und Auto, im Rückblick und im Voraus. Die Balken zeigen, wann etwas lädt oder entlädt.
-- **Aktuelle Aktion**: was gerade läuft oder als Nächstes kommt.
-- **Planung**: was deine Apps tun werden, mit Zeiten und kWh.
-- **Letzter Zeitraum**: Vorteil, Ladepreis, Verbrauch und Sonne für heute, gestern, 7 und 30 Tage.
-- **Messwerte**: woher dein Strom in diesem Moment kommt und wohin er fließt.
-- **Alles in Ordnung?** Die Meldungen deiner Apps an einem Ort, mit der Ursache und dem, was du tun kannst.
+1. **Mit EMS verbinden**: die Verbindung mit deinen anderen SatScan-Apps, an oder aus. Tippe auf den Punkt für eine Erklärung.
+2. **Alles in Ordnung**: Braucht etwas deine Aufmerksamkeit, steht es hier. Tippe darauf für die Ursache und was du tun kannst.
+3. **Schaltflächen**: Messwerte (woher dein Strom gerade kommt und wohin er fließt), Ertrag und Kosten, Kapazität, Empfehlung, Bericht und Prüfung. Rechts steht Discord.
+4. **Deine Autos**: wie voll sie sind und ob sie laden. Ein Tipp öffnet EV-Control Pro.
+5. **Deine anderen Apps**: ob sie aktuell sind. Ein Tipp öffnet die App.
+6. **Preis dieser Viertelstunde**: was Strom jetzt je kWh kostet.
+7. **Vorteil deiner Batterie** gegenüber Null am Zähler: gestern, jetzt und erwartet.
+8. **Hausbatterie jetzt**: wie voll deine Batterie ist, in Prozent und kWh.
+9. **Diagramm**: der Preis, die Sonne und die Ladung von Hausbatterie und Auto. Links von Jetzt steht, was war, rechts, was erwartet wird. Tippe für die Details.
+10. **Balken je Viertelstunde**: was deine Batterie (Pro) und deine Autos tun. Die Farben stehen unter dem Diagramm.
+11. **Balken im Diagramm**: schaltet die farbigen Balken im Diagramm an oder aus.
+12. **Aktuelle Aktion**: was gerade läuft oder als Nächstes kommt.
+13. **Planung**: was deine Apps tun werden, mit Zeiten und kWh. Tippe auf eine Zeile, um diesen Moment im Diagramm zu sehen.
+14. **Letzter Zeitraum**: Vorteil, Ladepreis, Verbrauch und Sonne für heute, gestern, 7 und 30 Tage. Tippe auf den Titel für mehr.
 
 EMS Command Pro schaut nur zu: Es schaltet nichts. Das Steuern übernehmen deine Apps.
 
